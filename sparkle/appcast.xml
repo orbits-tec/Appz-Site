@@ -6,16 +6,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <link>https://appz.orbits.tec.br/</link>
     <description>Appz Direct updates</description>
     <item>
-      <title>Appz Direct 2.0.7 (1037)</title>
-      <pubDate>Wed, 25 Nov 2026 21:39:59 +0000</pubDate>
-      <sparkle:version>1037</sparkle:version>
+      <title>Appz Direct 2.0.7 (1038)</title>
+      <pubDate>Thu, 03 Dec 2026 11:23:11 +0000</pubDate>
+      <sparkle:version>1038</sparkle:version>
       <sparkle:shortVersionString>2.0.7</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>27.2</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/orbits-tec/Appz-Site/releases/download/v2.0.7-1037/Appz.pkg" sparkle:edSignature="bWGTpKUoDzt/7S5/p/TiSgqbet2AyJ6ByGQF4++VE2DerhtzhNz9ek/VH4dp4mCfR8j7tR0yrh5Jj2m/FeihCA==" length="2803292" type="application/octet-stream"></enclosure>
+      <enclosure url="https://github.com/orbits-tec/Appz-Site/releases/download/v2.0.7-1038/Appz.pkg" sparkle:edSignature="XhYYWF/a3e/8Zxx4XR6qFmag07GxFb0vYd/rDlkQ8xRfO/Xx3Rim3c4byNkEAd54Zy15FRwHAFRu5EuJF5kNCw==" length="2857066" type="application/octet-stream"></enclosure>
     </item>
   </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: GYx8hKim2BxYHzN4zqTDRoaw9slNb0tIXz3OZfuxDaTqAUI79qmXEjGSLibyrRk6P/SHLYmzCQVAzUz8mh+GAA==
+edSignature: LN4UsyEkWo6LRwv8vWzgRjNuRMew1Hfw2qSAdaJR4LECk4Z4jtsHAJR02KJJW/ks6+oA7bdmMDrcPaf8ynIWBQ==
 length: 1126
 -->
