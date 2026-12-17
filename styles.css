@@ -127,6 +127,7 @@ body.sheet-open { overflow: hidden; }
 .privacy { margin-top: 60px; padding-top: 48px; padding-bottom: 70px; display: grid; grid-template-columns: 1fr 1.5fr; gap: 60px; position: relative; }
 .privacy h2 { font-size: 30px; line-height: 1.2; font-weight: 400; letter-spacing: -.8px; margin: 0; color: var(--text); }
 .privacy-content { max-width: 650px; }
+.privacy p + p { margin-top: 10px; }
 .privacy article + article { margin-top: 28px; }
 .privacy h3 { font-size: 17px; font-weight: 500; line-height: 1.5; margin: 0 0 10px; color: var(--text); }
 .privacy p { font-size: 15px; line-height: 1.8; color: var(--text); opacity: .85; margin: 0; }
