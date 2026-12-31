@@ -5,16 +5,31 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>Appz Direct</title>
     <link>https://appz.orbits.tec.br/</link>
     <description>Appz Direct updates</description>
+    <sparkle:bundleIdentifier>br.tec.orbits.appz.direct</sparkle:bundleIdentifier>
     <item>
-      <title>Appz Direct 2.0.9 (1044)</title>
-      <pubDate>Wed, 30 Dec 2026 15:01:57 +0000</pubDate>
-      <sparkle:version>1044</sparkle:version>
-      <sparkle:shortVersionString>2.0.9</sparkle:shortVersionString>
+      <title>Appz Direct 2.0.10 (1045)</title>
+      <pubDate>Thu, 31 Dec 2026 09:09:29 +0000</pubDate>
+      <sparkle:version>1045</sparkle:version>
+      <sparkle:shortVersionString>2.0.10</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/orbits-tec/Appz-Site/releases/download/v2.0.9-1044/Appz.pkg" sparkle:edSignature="El0C/lhKwozL0jp8Noaez7uI6v5nveg1lj+ALuZBBunTqe35YUq4N1sc3SGcYlbrETcQKxaNRIC0ow5Amxv4Ag==" length="3991911" type="application/octet-stream"></enclosure>
+      <description xml:lang="en"><![CDATA[
+        <ul>
+          <li>Appz now meets the security requirements of macOS 27.3.</li>
+          <li>Fixed an issue that affected window previews when switching between applications and in the Dock.</li>
+          <li>Stronger security verification for updates.</li>
+        </ul>
+      ]]></description>
+      <description xml:lang="pt-BR"><![CDATA[
+        <ul>
+          <li>O Appz agora está adequado aos requisitos de segurança do macOS 27.3.</li>
+          <li>Corrigido um problema que afetava a pré-visualização das janelas ao alternar entre aplicativos e no Dock.</li>
+          <li>Verificação de segurança reforçada nas atualizações.</li>
+        </ul>
+      ]]></description>
+      <enclosure url="https://github.com/orbits-tec/Appz-Site/releases/download/v2.0.10-1045/Appz.pkg" sparkle:edSignature="SKOruQF+E7AsNtO+n3AIZAlh8FkCg12SwfY8eWU69AkyWpPOFShdbP0d+BzjnE68sJgIqwdpjIsCpy3Io1JvAQ==" length="4009804" type="application/octet-stream"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: WDCD+ap0h3/sanKQE45kDlKXMNsCSKLEI8JSV3ZfKGp4HqbN52+c7toh0k3CDG3xBsowuc/Bcsf3FPU1Y3GbAw==
-length: 1125
+edSignature: NIhwV8LoMRy3xeHa4kKL2ARYxTPvOocWBvrr4PM4l/RaKPH2/WW9AW2JlXMY2ZB6HZZXe4oVic2Mh1Si0+kNCw==
+length: 1954
 -->
